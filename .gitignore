@@ -50,3 +50,10 @@ app.*.map.json
 # 打出来的安装包不进仓库，放 Release 里（仓库只存源码）
 /release/
 /build/
+
+# 本地工具与内部文档，不进公开仓库（文件仍保留在本机）
+/推送到GitHub.bat
+/GITHUB发布指南.md
+/ROADMAP.md
+/build_apk.bat
+/push_log.txt
