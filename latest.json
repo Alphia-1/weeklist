@@ -1,8 +1,8 @@
 {
-  "_说明": "App 的「检查更新」读这个文件。versionCode 每次发版必须加 1（当前 App 是 3）。",
+  "_说明": "App 的「检查更新」读这个文件。versionCode 每次发版必须加 1（当前 App 是 3）。apkUrl 走了 ghproxy 加速，因为直连 github releases 在国内很慢。",
   "versionCode": 3,
   "versionName": "1.2.0",
   "notes": "新增逾期回顾、每晚提醒、周日复盘；修复分类识别",
-  "apkUrl": "https://github.com/Alphia-1/weeklist/releases/download/v1.2.0/WeekList-v1.2.0-arm64.apk",
+  "apkUrl": "https://ghproxy.net/https://github.com/Alphia-1/weeklist/releases/download/v1.2.0/WeekList-v1.2.0-arm64.apk",
   "pageUrl": "https://github.com/Alphia-1/weeklist/releases/latest"
 }
