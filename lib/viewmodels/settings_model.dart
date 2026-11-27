@@ -13,7 +13,6 @@ class SettingsModel extends ChangeNotifier {
   static const _kAiBase = 'pref_ai_base';
   static const _kAiKey = 'pref_ai_key';
   static const _kAiModel = 'pref_ai_model';
-  static const _kUpdateUrl = 'pref_update_url';
   static const _kReminderOn = 'pref_reminder_on';
   static const _kReminderH = 'pref_reminder_h';
   static const _kReminderM = 'pref_reminder_m';
@@ -48,10 +47,6 @@ class SettingsModel extends ChangeNotifier {
         apiKey: _aiApiKey,
         model: _aiModel,
       );
-
-  // ── 更新检查 ─────────────────────────────────────────────────
-  String _updateUrl = '';
-  String get updateUrl => _updateUrl;
 
   // ── 提醒与回顾 ───────────────────────────────────────────────
   bool _reminderEnabled = false;
@@ -98,7 +93,6 @@ class SettingsModel extends ChangeNotifier {
     _aiBaseUrl = _prefs?.getString(_kAiBase) ?? '';
     _aiApiKey = _prefs?.getString(_kAiKey) ?? '';
     _aiModel = _prefs?.getString(_kAiModel) ?? '';
-    _updateUrl = _prefs?.getString(_kUpdateUrl) ?? '';
     _reminderEnabled = _prefs?.getBool(_kReminderOn) ?? false;
     _reminderHour = _prefs?.getInt(_kReminderH) ?? 20;
     _reminderMinute = _prefs?.getInt(_kReminderM) ?? 30;
@@ -202,9 +196,4 @@ class SettingsModel extends ChangeNotifier {
     await _prefs?.setString(_kAiModel, _aiModel);
   }
 
-  Future<void> setUpdateUrl(String url) async {
-    _updateUrl = url.trim();
-    notifyListeners();
-    await _prefs?.setString(_kUpdateUrl, _updateUrl);
-  }
 }

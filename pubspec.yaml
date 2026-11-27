@@ -1,7 +1,7 @@
 name: weeklist
 description: "WeekList · 以周为单位的清单与打卡"
 publish_to: "none"
-version: 1.2.0+3
+version: 1.2.1+4
 
 environment:
   sdk: ^3.6.0
