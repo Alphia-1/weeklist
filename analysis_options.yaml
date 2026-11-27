@@ -1,0 +1,16 @@
+analyzer:
+  language:
+    strict-casts: false
+  errors:
+    unused_element: warning
+    unused_field: warning
+  exclude:
+    - build/**
+    - android/**
+
+linter:
+  rules:
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - avoid_print
+    - use_key_in_widget_constructors

@@ -1,0 +1,28 @@
+name: weeklist
+description: "WeekList · 以周为单位的清单与打卡"
+publish_to: "none"
+version: 1.2.0+3
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.0
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  shared_preferences: ^2.2.0
+  http: ^1.2.0
+  url_launcher: ^6.2.0
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

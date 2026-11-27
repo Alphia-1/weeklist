@@ -1,0 +1,8 @@
+{
+  "_说明": "这个文件传到 GitHub 仓库根目录后，App 里的「检查更新」就读它。把下面三处『你的用户名』换掉，versionCode 每次发版都要加 1。",
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "notes": "新增逾期回顾、每晚提醒、周日复盘；修复分类识别",
+  "apkUrl": "https://github.com/你的用户名/weeklist/releases/download/v1.2.0/WeekList-v1.2.0-arm64.apk",
+  "pageUrl": "https://github.com/你的用户名/weeklist/releases/latest"
+}
