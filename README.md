@@ -259,3 +259,37 @@ flutter build apk --release
 1. 专注计时 + 按专注时长的饼图（对齐你发的那张截图）
 2. 重复任务（每周X自动生成）
 3. WebDAV 同步
+
+---
+
+## 六、致谢与许可
+
+### 许可
+
+本项目源码使用 [MIT License](LICENSE)。
+
+第三方依赖全部是宽松许可（BSD-3-Clause / MIT / BSD-2-Clause / Apache-2.0），允许商用、闭源、修改，唯一义务是保留版权声明——而 Flutter 构建时会自动把所有依赖的许可证汇总进 APK 的 `NOTICES` 文件，这一步构建工具已经代劳了。
+
+### 设计上的参考
+
+功能与设计参考过下面这些开源项目，但**没有复制任何一行代码**，只借鉴了思路与交互范式（版权保护的是"表达"，不保护"思想"）：
+
+| 项目 | 参考了什么 |
+|---|---|
+| [FriesI23/mhabit](https://github.com/FriesI23/mhabit) | 习惯打分与长期趋势的可视化思路 |
+| [InlitX/streak](https://github.com/InlitX/streak) | 强调色体系、活动热力图的呈现方式 |
+| [designDo/flutter-checkio](https://github.com/designDo/flutter-checkio) | 主题与字体切换的产品做法 |
+| [eomapps/habittrack_flutter](https://github.com/eomapps/habittrack_flutter) | Provider + MVVM + sqflite 的分层骨架 |
+| [kpanko/todoistScheduler](https://github.com/kpanko/todoistScheduler) | 「每日容量上限，超出往后顺延」的排程算法思路 |
+| [Henry-Li-R/SnapNShift](https://github.com/Henry-Li-R/SnapNShift) | 一键把逾期任务整体顺延（Push Mode） |
+| [kaustubhjadhav-cs/TodoLoggerApp](https://github.com/kaustubhjadhav-cs/TodoLoggerApp) | 「一个任务被推迟了几天」这个指标 |
+| [YZune/WakeupSchedule_Kotlin](https://github.com/YZune/WakeupSchedule_Kotlin) | 课表导入走「截图交给大模型解析」的取巧路径（尚未实现） |
+| [dan-labs-ai/flutter-claw](https://github.com/dan-labs-ai/flutter-claw) | Flutter 端 agent 的 tool-calling 架构范式（尚未实现） |
+| [3d-jq/personal-agent-app](https://github.com/3d-jq/personal-agent-app) | agent 工具的白名单 / 只读隔离权限设计（尚未实现） |
+
+### 完全自有的部分
+
+- 全部 Dart 代码
+- 应用图标（由 `tool/make_icon.py` 生成，没有使用任何第三方素材）
+- 配色方案（`lib/core/theme/app_palette.dart`）
+- AI 排程的本地规则解析器（`lib/data/services/ai_planner.dart`）
